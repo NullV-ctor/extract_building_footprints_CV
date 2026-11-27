@@ -10,7 +10,7 @@ Does the model that wins on pixel IoU still win after its segmentation masks are
 
 [SpaceNet-2 Building Detection](https://spacenet.ai/spacenet-buildings-dataset-v2/) provides imagery and building footprint annotations. The proposal specifies AOI-5 Khartoum spatial 70/15/15 train/validation/test split, plus AOI-2 Las Vegas transfer. An openly licensed Indian tile is qualitative only and must have a recorded source and licence. No dataset files are included or downloaded by this repository.
 
-Prepare extracted images and labels outside the repository and supply a `manifest.csv` as described in the notebook. The user is responsible for verifying the spatial split and dataset licensing. Do not use test scenes to tune settings.
+Prepare extracted images and labels outside the repository. The notebook can discover matching RGB GeoTIFFs and GeoJSON labels and write a spatial-block `manifest.csv` under the dataset root. Inspect its split audit and the dataset licence before training. Do not use test scenes to tune settings.
 
 ## Environment and execution
 
@@ -52,4 +52,4 @@ AI assisted with code, the report, the slides and the explanation guide. Both te
 
 ## Public repository
 
-No public GitHub repository has been created. A public URL must be added to the report and form and checked in an incognito window before submission. The current folder is not a completed Git repository.
+Public repository: https://github.com/NullV-ctor/extract_building_footprints_CV . Anonymous HTTPS git access was verified on 27 November 2026. The final report must include this link and the updated code must be pushed and checked from a fresh clone before submission.
